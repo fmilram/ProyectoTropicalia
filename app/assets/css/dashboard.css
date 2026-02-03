@@ -1,0 +1,73 @@
+/* dashboard.css */
+
+/* Body general */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    margin: 0;
+    padding: 0 20px;
+}
+
+/* Contenedor principal */
+.dashboard-container {
+    max-width: 1200px;
+    margin: 30px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+/* Título principal */
+.dashboard-container h1 {
+    font-size: 2rem;
+    color: #2E8B57;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Secciones del dashboard */
+.dashboard-section {
+    background-color: #fff;
+    padding: 25px 20px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+/* Títulos de las secciones */
+.dashboard-section h2 {
+    margin-top: 0;
+    color: #2E8B57;
+    margin-bottom: 15px;
+}
+
+/* Texto de resumen */
+.dashboard-section p {
+    font-size: 1rem;
+    line-height: 1.6;
+    margin: 8px 0;
+}
+
+/* Lista de accesos rápidos */
+.dashboard-section ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.dashboard-section ul li a {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #2E8B57;
+    color: #fff;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.dashboard-section ul li a:hover {
+    background-color: #3CB371;
+    transform: scale(1.05);
+}

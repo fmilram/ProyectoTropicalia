@@ -1,0 +1,98 @@
+.edit-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px 20px;
+    background-color: #f0f4f8;
+    min-height: calc(100vh - 120px); /* ajusta según header + nav */
+}
+
+.edit-card {
+    background-color: #ffffff;
+    padding: 30px 25px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    max-width: 500px;
+    width: 100%;
+    text-align: left;
+}
+
+.edit-card h1 {
+    text-align: center;
+    color: #2E8B57;
+    margin-bottom: 25px;
+    font-size: 2rem;
+}
+
+.edit-card input[type="text"],
+.edit-card input[type="email"],
+.edit-card input[type="password"],
+.edit-card input[type="number"],
+.edit-card input[type="date"],
+.edit-card select,
+.edit-card textarea,
+.edit-card input[type="file"] {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: border-color 0.3s, box-shadow 0.3s;
+    box-sizing: border-box;
+}
+
+.edit-card textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.edit-card input:focus,
+.edit-card select:focus,
+.edit-card textarea:focus {
+    border-color: #2E8B57;
+    box-shadow: 0 0 5px rgba(46,139,87,0.5);
+    outline: none;
+}
+
+.edit-card input[type="checkbox"] {
+    width: auto;
+    margin-right: 10px;
+}
+
+.edit-card button {
+    width: 100%;
+    padding: 12px;
+    background-color: #2E8B57;
+    color: #fff;
+    font-size: 1rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.edit-card button:hover {
+    background-color: #3CB371;
+    transform: scale(1.02);
+}
+
+.edit-card a {
+    display: inline-block;
+    margin-top: 15px;
+    color: #2E8B57;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.edit-card a:hover {
+    color: #3CB371;
+}
+
+.edit-card img {
+    display: block;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    max-width: 100%;
+}

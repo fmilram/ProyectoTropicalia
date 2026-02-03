@@ -1,0 +1,44 @@
+.intro {
+    display: flex;
+    align-items: flex-start;
+    gap: 70px;
+    margin: 40px 20px;
+}
+
+.intro-imagen {
+    flex: 0 0 25%; 
+}
+
+.intro-imagen img {
+    width: 100%;
+    border-radius: 12px;
+    object-fit: cover;
+    display: block;
+}
+
+.intro-texto {
+    flex: 1;
+}
+
+.intro-texto h2 {
+    margin-top: 0;
+    font-size: 2rem;
+    color: #000000;
+}
+
+.intro-texto p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.intro-texto ul {
+    font-size: 1.2rem;       
+    line-height: 2;          
+    margin-left: 20px;       
+    padding-left: 0;       
+}
+
+.intro-texto ul li {
+    margin-bottom: 10px;  
+}

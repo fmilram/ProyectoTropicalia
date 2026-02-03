@@ -1,0 +1,27 @@
+.site-header {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 15px 30px 15px 0;
+    background-color: #2ECC71;
+    color: white;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    margin-left: 0;
+}
+
+.logo {
+    width: 100px;
+    height: 100px;
+    margin-right: 15px;
+}
+
+.site-title {
+    font-size: 2rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
